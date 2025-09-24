@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS PLAYLIST (
+    songId INT PRIMARY KEY AUTO_INCREMENT,
+    songName VARCHAR(255) NOT NULL,
+    lyricist VARCHAR(255),
+    singer VARCHAR(255),
+    musicDirector VARCHAR(255)
+);
